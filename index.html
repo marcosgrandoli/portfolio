@@ -214,7 +214,7 @@ body.docked nav a{color:var(--fg)}body.docked nav a:hover{background:var(--bd)}
 .bar{display:none}
 /* portada */
 .hero2{position:relative;height:100vh;height:100svh;background:var(--bg);padding:0!important}
-.hs{position:relative;height:100%;overflow:hidden;background:var(--bg)}
+.hs{position:relative;height:100%;overflow:hidden;background:var(--bg);display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:3vh}
 .hm,.shade{display:none}
 .hp{position:absolute;left:50%;top:50%;height:80%;aspect-ratio:4/5;max-width:88vw;object-fit:cover;border-radius:26px;transform:translate(-50%,-52%);box-shadow:0 40px 90px -20px rgba(0,0,0,.6)}
 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,12,.35),rgba(10,10,12,.1) 40%,rgba(10,10,12,.6));pointer-events:none}
@@ -222,14 +222,14 @@ h1{position:fixed;left:50%;top:40%;z-index:70;margin:0;text-align:center;white-s
 h1 .ln{display:inline-block;margin:0!important;margin-right:.22em!important;padding-bottom:.08em}h1 .ln~.ln{margin-right:0!important}
 h1.dk{pointer-events:auto}
 h1::after{content:"";display:inline-block;width:.15em;height:.15em;border-radius:50%;background:var(--pur);margin-left:.05em}h1 .ch{letter-spacing:-.02em!important}h1 .eo{border-color:currentColor!important;margin:0 -.015em 0 -.01em!important}h1 .ln{margin-right:.2em!important;overflow:visible!important}h1 .ln~.ln{margin-right:0!important}h1 .eo i{background:currentColor!important}
-.tagw{position:absolute;left:0;right:0;top:52%;text-align:center;padding:0 20px;will-change:opacity,transform}
+.tagw{position:relative!important;top:auto!important;left:auto;right:auto;text-align:center;padding:0 20px;margin-bottom:clamp(22px,5vh,52px);will-change:opacity,transform}
 .tag{font-size:clamp(22px,3.2vw,42px);font-weight:500;letter-spacing:-.02em;color:var(--fg);display:flex;gap:.3em;justify-content:center;align-items:baseline;flex-wrap:wrap}
 .rot{display:inline-grid;text-align:left}
 .rot i{grid-area:1/1;font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.12em;letter-spacing:0;color:var(--pur);opacity:0;transform:translateY(.45em);filter:blur(6px);transition:opacity .7s,transform .8s,filter .7s}
 .rot i.on{opacity:1;transform:none;filter:none}.rot i.out{opacity:0;transform:translateY(-.45em);filter:blur(6px)}
 .hs .btns{margin-top:26px;justify-content:center}
 
-.hint{display:none;position:absolute;bottom:22px;left:0;right:0;text-align:center;color:var(--mute);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.hint{display:none!important;position:absolute;bottom:22px;left:0;right:0;text-align:center;color:var(--mute);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
 .fade{display:none;position:absolute;left:0;right:0;top:0;height:200%;background:linear-gradient(180deg,transparent 0,var(--bg) 30%);transform:translateY(100vh);pointer-events:none;will-change:transform}
 /* botones */
 .btn{border-radius:99px;font-size:14px;font-weight:600;letter-spacing:0;padding:13px 24px;border:1px solid transparent}
@@ -275,10 +275,10 @@ h2 em,.stmt em{font-family:var(--serif);font-style:italic;font-weight:400;color:
 .cta h2{font-size:clamp(44px,9vw,104px);letter-spacing:-.035em!important}
 footer{font-size:13px;border-top:1px solid var(--bd)}.fm{font-size:14px;font-weight:500;letter-spacing:0}
 .beam{z-index:0}
-@media(max-width:640px){nav a:not(:last-of-type){display:none}nav a:last-of-type{background:none;color:var(--fg);padding:7px 13px;border:0}.hero2{height:100svh}.hp{height:70%}.tagw{top:50%}.arrows{display:none}.stats>div{padding-left:12px}.stats b{font-size:26px}}
+@media(max-width:640px){nav a:not(:last-of-type){display:none}nav a:last-of-type{background:none;color:var(--fg);padding:7px 13px;border:0}.hero2{height:100svh}.hp{height:70%}.tagw{top:auto}.arrows{display:none}.stats>div{padding-left:12px}.stats b{font-size:26px}}
 
-.tl2{position:absolute;left:0;right:0;bottom:7%;height:calc(clamp(96px,17vh,150px) + 40px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);pointer-events:none}
-.tl2 .tr{position:absolute;left:0;height:clamp(26px,5vh,44px);display:flex;gap:8px;white-space:nowrap;animation:trk linear infinite;will-change:transform}
+.tl2{position:relative;flex:none;left:auto;right:auto;height:170px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);pointer-events:none}
+.tl2 .tr{position:absolute;left:0;display:flex;gap:8px;white-space:nowrap;animation:trk linear infinite;will-change:transform}
 .tl2 .tr i{display:block;height:100%;border-radius:9px;flex:none}
 .tl2 .tr i.a{background:var(--fg)}.tl2 .tr i.b{background:var(--pur)}.tl2 .tr i.c{background:var(--surf);border:1px solid var(--bd)}.tl2 .tr i.d{background:var(--bd)}
 @keyframes trk{to{transform:translateX(-50%)}}
@@ -294,10 +294,11 @@ footer{font-size:13px;border-top:1px solid var(--bd)}.fm{font-size:14px;font-wei
 <body>
 <script id="data" type="application/json">{"videos":[{"title":"","cat":"","fmt":"v","url":"https://youtube.com/shorts/lPtLD8N9dzo","cover":""},{"title":"","cat":"","fmt":"v","url":"https://youtube.com/shorts/27zxrsGZfyI","cover":""},{"title":"","cat":"","fmt":"v","url":"https://youtube.com/shorts/mSfXmhZY9q8","cover":""},{"title":"","cat":"","fmt":"v","url":"https://youtube.com/shorts/SEGNXoE8lkw","cover":""},{"title":"","cat":"","fmt":"h","url":"https://youtu.be/AKvGcPfwRik","cover":""},{"title":"","cat":"","fmt":"h","url":"https://youtu.be/Gde5J2lefMo","cover":""}],"site":{"sub":"Editor de video para medios y creadores. Historias con ritmo, intención y algo que contar.","about":"Me gusta transformar ideas y grandes cantidades de material en historias con ritmo, intención y personalidad.\n\nTrabajé con medios, proyectos y creadores, adaptándome a distintos estilos y objetivos. Me interesa encontrar ese corte, momento o recurso que hace que alguien quiera seguir mirando.\n\nCombino edición, narrativa e IA para crear contenido que no solo se vea bien, sino que tenga algo que contar.","cv":"CV-Marcos-Grandoli.pdf","li":"https://www.linkedin.com/in/marcos-gabriel-grandoli-302009245/","wa":"541130715397","ig":"marcxs.mp4","mail":"marcosgrandolicontacto@gmail.com","photo":"foto-marcos.webp"}}</script>
 <div class="beam"></div><nav><div class="w"><b>Marcos Grandoli</b><div><a href="#trabajos">Trabajos</a><a href="#sobre-mi">Sobre mí</a><a href="#cv" data-cv="">CV</a><a href="#contacto">Contacto</a><button id="tg" type="button" data-m="dark" aria-label="Cambiar a modo claro" title="Modo claro"><svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg><svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"></path></svg></button></div></div></nav>
-<section class="hero2" id="top"><div class="hs"><div class="hm"></div><div class="tl2" id="tl2" aria-hidden="true"><div class="ph2"><b id="tc">00:00:00:00</b></div></div><div class="shade"></div>
+<section class="hero2" id="top"><div class="hs"><div class="hm"></div><div class="shade"></div>
 <p class="sub" hidden>Editor de video para medios y creadores.</p>
 <div class="tagw"><p class="tag">Editor de video para <span class="rot"><i class="on">reels</i><i>podcasts</i><i>shorts</i><i>publicidad</i><i>streams</i></span></p>
 <div class="btns"><a class="btn p" href="https://wa.me/541130715397">Escribime</a><a class="btn s" href="#cv" id="cv1" data-cv="">Ver CV</a><a class="btn s" href="#trabajos">Ver trabajos</a></div></div>
+<div class="tl2" id="tl2" aria-hidden="true"><div class="ph2"><b id="tc">00:00:00:00</b></div></div>
 <div class="hint">Desliza</div><div class="fade"></div></div></section>
 <h1 id="h1" aria-label="Marcos Grandoli"></h1>
 <div class="w">
@@ -483,7 +484,7 @@ try{if(window.claude&&claude.use)claude.use("user").then(function(u){return u&&P
 (function(){var hero=document.querySelector(".hero2"),h1=document.getElementById("h1"),fade=document.querySelector(".fade"),tw=document.querySelector(".tagw"),hint=document.querySelector(".hint"),hp=document.querySelector(".hp");if(!hero||!h1)return;
 function cl(v,a,b){return Math.min(b,Math.max(a,v))}function ss(a,b,x){var t=cl((x-a)/(b-a),0,1);return t*t*(3-2*t)}
 function upd(){var vh=innerHeight,end=vh*.8,p=cl(scrollY/end,0,1),fs=parseFloat(getComputedStyle(h1).fontSize),hh=h1.offsetHeight/ (h1.dataset.sc?parseFloat(h1.dataset.sc):1)||fs;
-var e=ss(.04,.6,p),tgt=Math.min(1,26/fs),sc=1+(tgt-1)*e,top0=vh*.27,top1=14,top=top0+(top1-top0)*e;
+var e=ss(.04,.6,p),tgt=Math.min(1,26/fs),sc=1+(tgt-1)*e,top0=Math.max(66,(tw.offsetTop-h1.offsetHeight)/2+8),top1=14,top=top0+(top1-top0)*e;
 h1.dataset.sc=sc;var W=h1.offsetWidth,vw=innerWidth,gx=Math.max(20,(vw-1040)/2+22),fin=gx+W*tgt/2;h1.style.left=(vw/2+(fin-vw/2)*e)+"px";h1.style.top=top+"px";h1.style.transform="translateX(-50%) scale("+sc+")";
 var dk=scrollY>vh-84;h1.classList.toggle("dk",dk);document.body.classList.toggle("docked",scrollY>vh-70);
 fade.style.transform="translateY("+(vh*(1-1.6*ss(.2,.8,p)))+"px)";
@@ -499,7 +500,7 @@ var g=document.getElementById("g"),tb=document.getElementById("trabajos");if(g&&
 </script>
 <script>
 (function(){var t=document.getElementById("tl2");if(!t)return;var seed=7;function rnd(){seed=(seed*9301+49297)%233280;return seed/233280}
-var sp=[70,52,90],cl=["a","b","c","d"];[0,1,2].forEach(function(r){var tr=document.createElement("div");tr.className="tr";tr.style.top=(40+r*Math.round(Math.max(34,Math.min(innerHeight*.06,52))))+"px";tr.style.animationDuration=sp[r]+"s";var h="";for(var k=0;k<2;k++){seed=11+r*5;for(var i=0;i<16;i++){var w=60+Math.round(rnd()*180),c=cl[Math.floor(rnd()*4)];if(r==0&&c=="d")c="a";h+='<i class="'+c+'" style="width:'+w+'px"></i>'}}tr.innerHTML=h;t.insertBefore(tr,t.firstChild)});
+var sp=[70,52,90],cl=["a","b","c","d"];[0,1,2].forEach(function(r){var tr=document.createElement("div");tr.className="tr";var st=Math.round(Math.max(34,Math.min(innerHeight*.06,52)));t.style.height=(40+3*st)+"px";tr.style.height=(st-8)+"px";tr.style.top=(40+r*st)+"px";tr.style.animationDuration=sp[r]+"s";var h="";for(var k=0;k<2;k++){seed=11+r*5;for(var i=0;i<16;i++){var w=60+Math.round(rnd()*180),c=cl[Math.floor(rnd()*4)];if(r==0&&c=="d")c="a";h+='<i class="'+c+'" style="width:'+w+'px"></i>'}}tr.innerHTML=h;t.insertBefore(tr,t.firstChild)});
 var tc=document.getElementById("tc"),t0=performance.now();setInterval(function(){var ms=performance.now()-t0,f=Math.floor(ms/1000*30)%30,sc=Math.floor(ms/1000)%60,mn=Math.floor(ms/60000);function z(n){return(n<10?"0":"")+n}tc.textContent="00:"+z(mn)+":"+z(sc)+":"+z(f)},66)})();
 </script>
 </body></html>
