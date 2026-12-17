@@ -287,53 +287,82 @@ footer{font-size:13px;border-top:1px solid var(--bd)}.fm{font-size:14px;font-wei
 .ph2 b{position:absolute;top:-24px;left:50%;transform:translateX(-50%);font-size:12px;font-weight:600;letter-spacing:.06em;color:var(--pur);font-variant-numeric:tabular-nums;white-space:nowrap}
 @media(prefers-reduced-motion:reduce){.tl2 .tr{animation:none}}
 @media(min-width:760px){.svc{grid-template-columns:repeat(6,1fr)!important}.svc>div{grid-column:span 2}.svc>div:nth-child(n+4){grid-column:span 3}}
-.vd{display:block;font-weight:400;font-size:12px;line-height:1.4;font-style:normal;opacity:.75;margin-top:4px;letter-spacing:0}.mdsc_{color:#fff;font-size:14px;text-align:center;margin:12px 16px 0;max-width:520px}.mw{display:flex;align-items:center;gap:28px;max-width:96vw}.ms{width:260px;color:#fff;display:flex;flex-direction:column;gap:10px}.ms small{opacity:.6;font-size:11px;letter-spacing:.08em;text-transform:uppercase}.ms h3{margin:0;font-size:22px;line-height:1.2;font-weight:600}.ms p{margin:0;font-size:14px;line-height:1.5;opacity:.85}.lks{display:flex;flex-direction:column;gap:8px;margin-top:6px}.lkb{display:inline-block;padding:11px 18px;border-radius:999px;background:#fff;color:#141416!important;font-size:14px;font-weight:500;text-align:center;text-decoration:none}.lkb:hover{background:#D3263A;color:#fff!important}.mx{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:34px;line-height:1;cursor:pointer}.mb.hz{width:min(62vw,860px)}@media(max-width:860px){.mw{flex-direction:column;gap:14px;max-height:92vh;overflow:auto}.ms{width:min(92vw,420px)}.mb.hz{width:92vw}.mb{height:min(58vh,520px)}}</style>
+.vd{display:block;font-weight:400;font-size:12px;line-height:1.4;font-style:normal;opacity:.75;margin-top:4px;letter-spacing:0}.mdsc_{color:#fff;font-size:14px;text-align:center;margin:12px 16px 0;max-width:520px}.mw{display:flex;align-items:center;gap:28px;max-width:96vw}.ms{width:260px;color:#fff;display:flex;flex-direction:column;gap:10px}.ms small{opacity:.6;font-size:11px;letter-spacing:.08em;text-transform:uppercase}.ms h3{margin:0;font-size:22px;line-height:1.2;font-weight:600}.ms p{margin:0;font-size:14px;line-height:1.5;opacity:.85}.lks{display:flex;flex-direction:column;gap:8px;margin-top:6px}.lkb{display:inline-block;padding:11px 18px;border-radius:999px;background:#fff;color:#141416!important;font-size:14px;font-weight:500;text-align:center;text-decoration:none}.lkb:hover{background:#D3263A;color:#fff!important}.mx{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:34px;line-height:1;cursor:pointer}.mb.hz{width:min(62vw,860px)}@media(max-width:860px){.mw{flex-direction:column;gap:14px;max-height:92vh;overflow:auto}.ms{width:min(92vw,420px)}.mb.hz{width:92vw}.mb{height:min(58vh,520px)}}
+.vrow{margin-top:34px}.rt{display:flex;align-items:center;justify-content:space-between;font-size:clamp(18px,2.4vw,24px);font-weight:600;letter-spacing:-.02em;margin:0 0 14px}.rt em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--pur)}
+.rt .arrows{position:static!important;top:auto;margin-left:auto}
+.card i video.hv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .pl{transition:opacity .25s}.card.on .pl{opacity:0}
+.card.on::after{opacity:.55}
+.stats{grid-template-columns:repeat(2,1fr)!important;gap:18px 0}
+@media(min-width:760px){.stats{grid-template-columns:repeat(4,1fr)!important}}
+.stats span{display:block;max-width:180px;margin:6px auto 0;line-height:1.35}
+.cl p span{font-size:15px!important;font-weight:500}
+.steps{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px;counter-reset:st}
+@media(min-width:760px){.steps{grid-template-columns:repeat(4,1fr)}}
+.steps li{counter-increment:st;border-top:2px solid var(--fg);padding:16px 4px 0;position:relative}
+.steps li::before{content:counter(st,decimal-leading-zero);display:block;font-family:var(--serif);font-style:italic;font-size:44px;line-height:1;color:var(--pur);margin-bottom:10px}
+.steps b{display:block;font-size:20px;letter-spacing:-.02em;margin-bottom:6px}.steps span{color:var(--mute);font-size:15px;line-height:1.45}
+.cta .lead{margin-left:auto;margin-right:auto}
+.btn.big{font-size:17px;padding:16px 28px}
+</style>
 <script>try{var t=localStorage.getItem("mgt2");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-<meta name="description" content="Marcos Grandoli, editor de video para medios y creadores.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marcosgrandoli.com/">
+<meta property="og:title" content="Marcos Grandoli – Editor de video">
+<meta property="og:description" content="Reels, shorts, podcasts y videos con IA para creadores, medios y marcas como Adidas, Red Bull y Zurich.">
+<meta property="og:image" content="https://marcosgrandoli.com/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Marcos Grandoli, editor de video: reels, shorts, podcasts y videos con IA para creadores, medios y marcas.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E">
 </head>
 <body>
-<script id="data" type="application/json">{"videos":[{"title":"Dieta","cat":"Revista de cultura digital","desc":"Dieta es una revista de cultura digital que funciona como curaduría: filtra lo que vale la pena consumir en internet sobre arte, cine, música y filosofía. Edité este short con subtítulos dinámicos y ritmo que acompaña sin apurar.","fmt":"v","url":"videos/dieta-mag.mp4","cover":"videos/dieta-mag.jpg","ig":"https://instagram.com/dieta.mag","cd":"Short con subtítulos dinámicos y ritmo rápido para retener hasta el final."},{"title":"Ema Rufian (@soyelrufian)","cat":"Short","desc":"El Rufián (Ema Rufian Hahn) es deportista híbrido, entrenador de famosos y creador de fitness con humor, con más de 160 mil seguidores entre Instagram, TikTok y YouTube. Edité sus videos para marcas como Adidas, Red Bull, Rexona y ENA. En este short: gancho fuerte en los primeros segundos y cortes al ritmo de la música.","fmt":"v","url":"videos/soyelrufian.mp4","cover":"videos/soyelrufian.jpg","ig":"https://instagram.com/soyelrufian","cd":"Gancho fuerte en los primeros segundos y cortes al ritmo de la música."},{"title":"ZIP","cat":"Short · Noticias","desc":"ZIP son «noticias comprimidas»: un medio de actualidad para Instagram y X, conducido por Fede Bareiro, con información verificada, sin opinión ni clickbait. Edito sus piezas con mensaje claro, subtítulos y visuales de apoyo.","fmt":"v","url":"videos/zip.mp4","cover":"videos/zip.jpg","ig":"https://www.instagram.com/somos.zip/","cd":"Noticias en formato corto: mensaje claro, subtítulos y visuales de apoyo."},{"title":"SeguraMente","cat":"Clip de podcast","desc":"SeguraMente es el podcast de Zurich Argentina sobre bienestar: salud emocional, vínculos, trabajo y finanzas, con una comunidad de más de 86 mil seguidores entre Instagram, TikTok y YouTube. Este clip es de la entrevista a Sergio «Maravilla» Martínez. Lo edité en vertical, con subtítulos y foco en lo mejor de la charla.","fmt":"v","url":"videos/podcast-zurich.mp4","cover":"videos/podcast-zurich.jpg","yt":"https://www.youtube.com/@seguramente.zurich","ig":"https://www.instagram.com/seguramente.zurich/","cd":"Clip de la entrevista a «Maravilla» Martínez, con subtítulos y foco en lo mejor de la charla."},{"title":"Barbie Bac","cat":"Video largo","desc":"Barbie Bac es azafata argentina y creadora de contenido radicada en Barcelona, con más de 2,7 M de suscriptores en YouTube, 800 mil en Instagram y 4,9 M en TikTok (según su sitio oficial). Edito sus videos largos de YouTube, con ritmo ágil y recursos visuales.","fmt":"h","url":"videos/barbie-bac.mp4","cover":"videos/barbie-bac.jpg","yt":"https://youtube.com/@barbiebac","cd":"Edición para YouTube: ritmo ágil, recursos visuales y humor para sostener la atención."},{"title":"Eze Chaval","cat":"Video largo","desc":"Eze Chaval recorre barrios y zonas poco mostradas de Argentina y Latinoamérica, en primera persona y sin guion. Edité este video con movimientos de cámara, efectos y transiciones dinámicas.","fmt":"h","url":"videos/eze-chaval.mp4","cover":"videos/eze-chaval.jpg","yt":"https://www.youtube.com/@EzeChaval","cd":"Edición para YouTube con movimientos de cámara, efectos y transiciones dinámicas."},{"title":"Capser · Publicidad con IA","cat":"Hecho con IA","desc":"Publicidad de un perfume generada con inteligencia artificial: imagen, escenas y edición.","fmt":"h","url":"videos/capser-ia.mp4","cover":"videos/capser-ia.jpg","cd":"Publicidad de un perfume generada con inteligencia artificial: imagen, escenas y edición."}],"site":{"sub":"Editor de video para medios y creadores. Historias con ritmo, intención y algo que contar.","about":"Me gusta transformar ideas y grandes cantidades de material en historias con ritmo, intención y personalidad.\n\nTrabajé con medios, proyectos y creadores, adaptándome a distintos estilos y objetivos. Me interesa encontrar ese corte, momento o recurso que hace que alguien quiera seguir mirando.\n\nCombino edición, narrativa e IA para crear contenido que no solo se vea bien, sino que tenga algo que contar.","cv":"CV-Marcos-Grandoli.pdf","li":"https://www.linkedin.com/in/marcos-gabriel-grandoli-302009245/","wa":"541130715397","ig":"marcxs.mp4","mail":"marcosgrandolicontacto@gmail.com","photo":"foto-marcos.webp"}}</script>
+<script id="data" type="application/json">{"videos":[{"title":"Dieta","cat":"Revista de cultura digital","desc":"Revista de cultura digital que filtra lo mejor de internet: arte, cine, música y filosofía. Subtítulos que acompañan y un ritmo que deja respirar la idea.","fmt":"v","url":"videos/dieta-mag.mp4","cover":"videos/dieta-mag.jpg","ig":"https://instagram.com/dieta.mag","cd":"Curaduría de cultura digital, en menos de un minuto."},{"title":"El Rufián","cat":"Fitness · +160K seguidores","desc":"Entrenador de famosos y creador de fitness con humor, con más de 160 mil seguidores. Edité sus videos para Adidas, Red Bull, Rexona y ENA.","fmt":"v","url":"videos/soyelrufian.mp4","cover":"videos/soyelrufian.jpg","ig":"https://instagram.com/soyelrufian","cd":"Gancho en el segundo uno, cortes al ritmo del tema."},{"title":"ZIP","cat":"Noticias · Short","desc":"Medio de noticias en formato corto para Instagram y X, conducido por Fede Bareiro. Información verificada, sin opinión ni clickbait: el desafío es que todo se entienda en segundos.","fmt":"v","url":"videos/zip.mp4","cover":"videos/zip.jpg","ig":"https://www.instagram.com/somos.zip/","cd":"Noticias comprimidas: lo que importa, sin vueltas."},{"title":"SeguraMente","cat":"Podcast · Zurich","desc":"Podcast de bienestar de Zurich Argentina, con más de 86 mil seguidores. Este clip es de la entrevista a Sergio «Maravilla» Martínez: busqué el momento que hace que te quedes hasta el final.","fmt":"v","url":"videos/podcast-zurich.mp4","cover":"videos/podcast-zurich.jpg","yt":"https://www.youtube.com/@seguramente.zurich","ig":"https://www.instagram.com/seguramente.zurich/","cd":"La entrevista a «Maravilla» Martínez, en clip vertical."},{"title":"Barbie Bac","cat":"YouTube · 2,7 M suscriptores","desc":"Azafata argentina y creadora de contenido, con 2,7 M de suscriptores en YouTube y 4,9 M en TikTok. Edito sus videos largos: recursos visuales y cortes rápidos para sostener la atención.","fmt":"h","url":"videos/barbie-bac.mp4","cover":"videos/barbie-bac.jpg","yt":"https://youtube.com/@barbiebac","cd":"Humor y ritmo ágil para un canal de 2,7 millones."},{"title":"Eze Chaval","cat":"YouTube · Documental urbano","desc":"Recorre barrios y zonas poco mostradas de Argentina y Latinoamérica, en primera persona y sin guion. Movimientos de cámara, efectos y transiciones para que el viaje se sienta.","fmt":"h","url":"videos/eze-chaval.mp4","cover":"videos/eze-chaval.jpg","yt":"https://www.youtube.com/@EzeChaval","cd":"Cámara en mano por los barrios que nadie muestra."},{"title":"Capser · Perfume","cat":"Hecho con IA","desc":"Publicidad de un perfume creada con inteligencia artificial: personajes, escenas y edición. Muestra lo que se puede lograr sin rodaje.","fmt":"h","url":"videos/capser-ia.mp4","cover":"videos/capser-ia.jpg","cd":"Una publicidad entera, sin cámara: todo generado con IA.","grp":"g3"}],"site":{"sub":"Editor de video para medios y creadores. Historias con ritmo, intención y algo que contar.","about":"Me gusta transformar ideas y grandes cantidades de material en historias con ritmo, intención y personalidad.\n\nTrabajé con medios, proyectos y creadores, adaptándome a distintos estilos y objetivos. Me interesa encontrar ese corte, momento o recurso que hace que alguien quiera seguir mirando.\n\nCombino edición, narrativa e IA para crear contenido que no solo se vea bien, sino que tenga algo que contar.","cv":"CV-Marcos-Grandoli.pdf","li":"https://www.linkedin.com/in/marcos-gabriel-grandoli-302009245/","wa":"541130715397","ig":"marcxs.mp4","mail":"marcosgrandolicontacto@gmail.com","photo":"foto-marcos.webp"}}</script>
 <div class="beam"></div><nav><div class="w"><b>Marcos Grandoli</b><div><a href="#trabajos">Trabajos</a><a href="#sobre-mi">Sobre mí</a><a href="#cv" data-cv="">CV</a><a href="#contacto">Contacto</a><button id="tg" type="button" data-m="dark" aria-label="Cambiar a modo claro" title="Modo claro"><svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg><svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"></path></svg></button></div></div></nav>
 <section class="hero2" id="top"><div class="hs"><div class="hm"></div><div class="shade"></div>
 <p class="sub" hidden>Editor de video para medios y creadores.</p>
 <div class="tagw"><p class="tag">Editor de video para <span class="rot"><i class="on">reels</i><i>podcasts</i><i>shorts</i><i>publicidad</i><i>streams</i></span></p>
-<div class="btns"><a class="btn p" href="https://wa.me/541130715397">Escribime</a><a class="btn s" href="#cv" id="cv1" data-cv="">Ver CV</a><a class="btn s" href="#trabajos">Ver trabajos</a></div></div>
+<div class="btns"><a class="btn p" href="https://wa.me/541130715397?text=Hola%20Marcos!%20Vi%20tu%20portfolio%20y%20quiero%20pedirte%20un%20presupuesto." target="_blank" rel="noopener">Pedí un presupuesto</a><a class="btn s" href="#cv" id="cv1" data-cv="">Ver CV</a><a class="btn s" href="#trabajos">Ver trabajos</a></div></div>
 <div class="tl2" id="tl2" aria-hidden="true"><div class="ph2"><b id="tc">00:00:00:00</b></div></div>
 <div class="hint">Desliza</div><div class="fade"></div></div></section>
 <h1 id="h1" aria-label="Marcos Grandoli"></h1>
 <div class="w">
 <div class="glow"></div><div class="bar" id="bar" style="width: 62.587576%;"></div>
-<div class="cl r in"><small>Trabajé con</small><p><span><a href="https://www.instagram.com/capser.studio" target="_blank" rel="noopener">Capser</a></span><span>Zeratype</span><span>SeguraMente · Zurich</span><span>En Teoría</span><span>Sociavide</span></p></div>
-<section class="enf" id="enfoque"><p class="eb r in">Enfoque</p><p class="stmt" id="stmt">No edito para llenar la pantalla. Edito para que no se vayan. Ganchos fuertes, buen ritmo y subtítulos dinámicos para Reels, TikTok, YouTube y podcasts.</p></section>
-<div class="mq" aria-hidden="true"><div>Reels <span>✦</span> Podcasts <span>✦</span> Shorts <span>✦</span> Publicidad <span>✦</span> Streams <span>✦</span> Informes <span>✦</span> Reels <span>✦</span> Podcasts <span>✦</span> Shorts <span>✦</span> Publicidad <span>✦</span> Streams <span>✦</span> Informes <span>✦</span> </div></div>
+<div class="cl r in"><small>Marcas y medios</small><p><span>Adidas</span><span>Red Bull</span><span>Rexona</span><span>ENA</span><span>Zurich</span><span>Zeratype</span><span>En Teoría</span><span>Barbie Bac</span><span>Sociavide</span></p></div>
 
 <section id="trabajos">
 <p class="eb r in">Selección</p><h2 class="r in">Trabajos <em>seleccionados</em>.</h2>
-<p class="lead r in">Una selección de lo que hice para medios y creadores.</p>
-<div class="grid" id="g"></div>
+<p class="lead r in">Pasá el mouse para ver un adelanto. Tocá para verlo completo.</p>
+<div class="vrow"><h3 class="rt">Shorts y reels</h3><div class="grid" id="g"></div></div>
+<div class="vrow"><h3 class="rt">Videos largos</h3><div class="grid" id="g2"></div></div>
+<div class="vrow"><h3 class="rt"><span>Hecho con <em>IA</em></span></h3><div class="grid" id="g3"></div></div>
 </section>
-<p class="eb r in rs">Mis resultados</p>
-<div class="stats r in"><div><b data-n="2" data-pre="+" data-suf=" mill.">+2 mill.</b><span>Views generadas</span></div><div><b data-n="500" data-pre="+">+500</b><span>Videos editados</span></div><div><b data-n="5" data-pre="+" data-suf=" años">+5 años</b><span>Editando</span></div></div>
+<p class="eb r in rs">En números</p>
+<div class="stats r in"><div><b data-n="5" data-pre="+" data-suf=" años">+5 años</b><span>Editando video</span></div><div><b data-n="70" data-pre="+">+70</b><span>Cuentas editadas en una red de medios</span></div><div><b data-n="100" data-suf="K">100K</b><span>Suscriptores de En Teoría en menos de un año</span></div><div><b data-n="40" data-pre="+">+40</b><span>Piezas verticales por mes</span></div></div>
 
+<section class="enf" id="enfoque"><p class="eb r in">Enfoque</p><p class="stmt" id="stmt">No edito para llenar la pantalla. Edito para que no se vayan. Ganchos fuertes, buen ritmo y subtítulos dinámicos para Reels, TikTok, YouTube y podcasts.</p></section>
+<div class="mq" aria-hidden="true"><div>Reels <span>✦</span> Podcasts <span>✦</span> Shorts <span>✦</span> Publicidad <span>✦</span> Streams <span>✦</span> Videos con IA <span>✦</span> Reels <span>✦</span> Podcasts <span>✦</span> Shorts <span>✦</span> Publicidad <span>✦</span> Streams <span>✦</span> Videos con IA <span>✦</span> </div></div>
 
 <section>
 <p class="eb r in">Servicios</p><h2 class="r in">Qué <em>hago</em>.</h2>
 <p class="lead r in">Formas de trabajar juntos.</p>
 <div class="svc r in">
 <div><b>Reels y shorts</b><span>Ritmo, subtítulos y cortes pensados para que se queden hasta el final.</span></div>
-<div><b>Podcasts y streams</b><span>De material largo a clips verticales, con el momento justo como gancho.</span></div>
+<div><b>Podcasts y streams</b><span>De horas de material a clips verticales, con el momento justo como gancho.</span></div>
 <div><b>Publicidad e informes</b><span>Piezas para medios y marcas, combinando narrativa e IA.</span></div>
-<div><b>Videos con IA</b><span>Genero videos e imágenes en movimiento con IA, en Higgsfield y otros generadores, para sumar escenas y efectos que no se pueden filmar.</span></div>
-<div><b>Edición más ágil con Claude</b><span>Uso Claude para agilizar la edición: ordenar el material, guiones, subtítulos y tareas repetitivas, para entregar más rápido.</span></div>
+<div><b>Videos con IA</b><span>Escenas, personajes y publicidades enteras generadas con IA, en Higgsfield y otros generadores.</span></div>
+<div><b>Edición más ágil con Claude</b><span>Ordeno material, guiones y subtítulos con IA para entregar más rápido, sin perder el criterio.</span></div>
 </div>
 </section>
 
-<section id="juego" style="text-align:center">
-<h2 class="r in"><em>Contratame</em>.</h2>
-<p class="lead r in">Ayudá a Marcos a llegar al contrato: saltá los obstáculos y juntá los ▶.</p>
-<div class="game r in" style="max-width:780px;padding:14px"><canvas id="gc" tabindex="0" style="width:100%;height:auto;display:block;border-radius:20px;touch-action:manipulation;user-select:none;-webkit-user-select:none;outline:none;cursor:pointer" width="1504" height="560"></canvas></div>
-<div class="btns" style="margin-top:20px"><a id="gw" class="btn p" style="display:none" href="https://wa.me/541130715397"><img class="em" src="img/party.svg" alt="" width="20" height="20"> ¡Contratado! Escribime →</a></div>
+<section id="proceso">
+<p class="eb r in">Proceso</p><h2 class="r in">Cómo <em>trabajo</em>.</h2>
+<ol class="steps r in">
+<li><b>Brief</b><span>Me contás la idea, el público y alguna referencia.</span></li>
+<li><b>Primer corte</b><span>Te mando una versión completa para ver ritmo y tono.</span></li>
+<li><b>Correcciones</b><span>Ajustamos lo que haga falta, sin vueltas.</span></li>
+<li><b>Entrega</b><span>En el formato de cada plataforma, en 5 días hábiles o menos.</span></li>
+</ol>
 </section>
 
 <section id="sobre-mi">
@@ -345,9 +374,11 @@ footer{font-size:13px;border-top:1px solid var(--bd)}.fm{font-size:14px;font-wei
 </section>
 
 <section class="cta" id="contacto">
-<h2 class="r in">¡Charlemos! <img class="em" src="img/wave.svg" alt="" width="64" height="64"></h2>
+<p class="eb r in">Contacto</p>
+<h2 class="r in">¿Tenés un proyecto? <em>Hagámoslo</em>.</h2>
+<p class="lead r in">Contame qué necesitás y te paso un presupuesto.</p>
+<div class="btns r in" style="justify-content:flex-start;margin:8px 0 30px"><a class="btn p big" href="https://wa.me/541130715397?text=Hola%20Marcos!%20Vi%20tu%20portfolio%20y%20quiero%20pedirte%20un%20presupuesto." target="_blank" rel="noopener">Pedí un presupuesto →</a><a class="btn s" href="#cv" data-cv="">Ver CV</a></div>
 <div class="soc r in"><a class="ic" id="icwa" href="https://wa.me/541130715397" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="img/whatsapp.webp" alt="" width="56" height="56" loading="lazy"></a><a class="ic" id="icig" href="https://instagram.com/marcxs.mp4" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/instagram.webp" alt="" width="56" height="56" loading="lazy"></a><a class="ic" id="icli" href="#" target="_blank" rel="noopener" aria-label="LinkedIn" style="display:none"><img src="img/linkedin.webp" alt="" width="56" height="56" loading="lazy"></a><a class="ic" id="icgm" href="mailto:marcosgrandolicontacto@gmail.com" aria-label="Email"><img src="img/gmail.webp" alt="" width="56" height="56" loading="lazy"></a></div>
-<div class="btns r in" style="margin-top:28px"><a class="btn s" href="#cv" data-cv="">Ver CV</a></div>
 </section>
 </div>
 <footer><a class="fm" href="mailto:contacto@marcosgrandoli.com">contacto@marcosgrandoli.com</a><span>© 2026 Marcos Grandoli</span></footer>
@@ -368,12 +399,12 @@ var lk=(v.yt?`<a class="lkb" href="${esc(v.yt)}" target="_blank" rel="noopener">
 m.innerHTML=`<div class="mw"><div class="mb${v.fmt=="h"?" hz":""}">${e.s?`<iframe src="${e.s.replace("www.youtube.com","www.youtube-nocookie.com")}" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>`:`<video src="${esc(e.f)}" controls autoplay playsinline></video>`}</div><aside class="ms"><small>${esc(v.cat)}</small><h3>${esc(v.title)}</h3>${v.desc?`<p>${esc(v.desc)}</p>`:""}${lk?`<div class="lks">${lk}</div>`:""}${e.s?`<a class="lkb" href="${esc(v.url)}" target="_blank" rel="noopener">Abrir en ${e.p} ↗</a>`:""}</aside></div><button class="mx" aria-label="Cerrar">×</button>`;
 m.querySelector(".mx").onclick=function(){m.remove()};
 m.onclick=function(ev){if(ev.target==m)m.remove()};document.body.appendChild(m)}
-function render(first){g.innerHTML="";D.videos.forEach(function(v,i){var c=document.createElement("div");c.className="card r"+(first?"":" in")+(v.fmt=="h"?" wide":"");var e0=emb(v.url),g0=`linear-gradient(170deg,${GC[i%8]})`,bg=v.cover?`url(${v.cover}) center/cover`:(e0&&e0.i?`url(https://i.ytimg.com/vi/${e0.i}/hqdefault.jpg) center/cover,${g0}`:g0);c.innerHTML=`<i style="background:${bg}">${(emb(v.url)||{}).f&&!v.cover?`<video src="${esc(v.url)}#t=0.1" muted playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover"></video>`:""}</i><span class="pl">▶</span><div><small>${esc(v.cat)}</small>${esc(v.title)}${v.cd||v.desc?`<em class="vd">${esc(v.cd||v.desc)}</em>`:""}</div>`;if(emb(v.url))c.onclick=function(){play(v)};tilt(c);g.appendChild(c)})}
+function render(first){["g","g2","g3"].forEach(function(id){var el=document.getElementById(id);if(el)el.innerHTML=""});var HV=matchMedia("(hover:hover)").matches;D.videos.forEach(function(v,i){var box=document.getElementById(v.grp||(v.fmt=="h"?"g2":"g"))||g;var c=document.createElement("div");c.className="card r"+(first?"":" in")+(v.fmt=="h"?" wide":"");var e0=emb(v.url),g0=`linear-gradient(170deg,${GC[i%8]})`,bg=v.cover?`url(${v.cover}) center/cover`:(e0&&e0.i?`url(https://i.ytimg.com/vi/${e0.i}/hqdefault.jpg) center/cover,${g0}`:g0);c.innerHTML=`<i style="background:${bg}"></i><span class="pl">▶</span><div><small>${esc(v.cat)}</small>${esc(v.title)}${v.cd||v.desc?`<em class="vd">${esc(v.cd||v.desc)}</em>`:""}</div>`;if(e0)c.onclick=function(){play(v)};if(HV&&e0&&e0.f){c.addEventListener("mouseenter",function(){var x=c.querySelector("video.hv");if(!x){x=document.createElement("video");x.className="hv";x.src=v.url;x.muted=true;x.loop=true;x.playsInline=true;x.preload="auto";c.querySelector("i").appendChild(x)}x.play().catch(function(){});c.classList.add("on")});c.addEventListener("mouseleave",function(){var x=c.querySelector("video.hv");if(x)x.pause();c.classList.remove("on")})}tilt(c);box.appendChild(c)})}
 function applySite(){var s=D.site,d=s.wa.replace(/\D/g,"");document.querySelector(".sub").textContent=s.sub;
 document.querySelector(".about > div:last-child").innerHTML=s.about.split(/\n\s*\n/).map(function(t){return"<p>"+esc(t)+"</p>"}).join("")+'<p class="now">Estoy construyendo <a href="https://www.instagram.com/capser.studio" target="_blank" rel="noopener">Capser</a>, mi propio estudio de edición de video y motion graphics. Muy pronto más novedades.</p>';
 var ph=document.querySelector(".ph");if(s.photo){ph.textContent="";ph.style.background="url("+s.photo+") center/cover"}
 document.querySelectorAll("[data-cv]").forEach(function(a){if(s.cv){a.href=s.cv;a.target="_blank";a.rel="noopener"}else a.href="#cv"});var hc=!s.cv;document.querySelectorAll("[data-cv],a[href=\"#cv\"],#cv").forEach(function(a){a.style.display=hc?"none":""});
-document.querySelectorAll("a[href^=\"https://wa.me/\"]").forEach(function(a){a.href="https://wa.me/"+d});
+document.querySelectorAll("a[href^=\"https://wa.me/\"]").forEach(function(a){a.href="https://wa.me/"+d+(a.search||"")});
 document.querySelectorAll("a[href^=\"https://instagram.com/\"]").forEach(function(a){a.href="https://instagram.com/"+s.ig});var li=document.getElementById("icli");if(li){if(s.li){li.href=s.li;li.style.display=""}else li.style.display="none"}
 document.querySelectorAll("a[href^=\"mailto:\"]").forEach(function(a){a.href="mailto:"+s.mail});}
 applySite();render(true);
@@ -381,68 +412,6 @@ try{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isI
 var h=document.getElementById("h1");["Marcos","Grandoli"].forEach(function(w,j){var l=document.createElement("span");l.className="ln";w.split("").forEach(function(c,i){var s=document.createElement("span");s.className="ch";s.style.setProperty("--i",i+j*6);if(c=="o"){s.className+=" eo";s.innerHTML="<i></i>"}else s.textContent=c;l.appendChild(s)});h.appendChild(l);if(!j)h.appendChild(document.createElement("br"))});
 try{document.querySelectorAll("[data-n]").forEach(function(b){var n=+b.dataset.n,pre=b.dataset.pre||"",suf=b.dataset.suf||"";b.textContent=pre+"0"+suf;var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){o.disconnect();var s=performance.now();(function f(t){var k=Math.min(1,(t-s)/1600),e=1-Math.pow(1-k,3);b.textContent=pre+Math.round(n*e)+suf;if(k<1)requestAnimationFrame(f)})(s)}});o.observe(b)})}catch(e){}
 var bar=document.getElementById("bar");addEventListener("scroll",function(){var m=document.documentElement.scrollHeight-innerHeight;bar.style.width=(m>0?scrollY/m*100:0)+"%"},{passive:true});
-var cv=document.getElementById("gc"),cx=cv.getContext("2d"),W=Math.max(340,Math.min(760,Math.round((document.getElementById("gc").parentNode.clientWidth||788)-28))),H=280,GR=232,U=5,dpr=Math.min(2,devicePixelRatio||1);
-cv.width=W*dpr;cv.height=H*dpr;cx.scale(dpr,dpr);
-var S="idle",ob=[],co=[],door=null,dist=0,spd=260,py=0,vy=0,coins=0,tk=0,last=0,gap=0,GOAL=4200,ds=false,fc=0,P={bg:"#FAF8F5",fg:"#1c1c1e",mute:"#6e6e73",line:"#e3e3e0",surf:"#fff",acc:"#2f4a63"};
-var LB=["presupuesto bajo","entrega para ayer","render 99%","sin audio"],FN='"Inter Tight","Hanken Grotesk",Helvetica,sans-serif';
-var DK=false,HC="#16161a",amb=0,ST=[],TP=matchMedia("(pointer:coarse)").matches;for(var si=0;si<26;si++)ST.push([Math.random()*760,8+Math.random()*(GR-70),.8+Math.random()*1.4]);
-function th(){var q=getComputedStyle(document.documentElement);for(var k in P){var v=q.getPropertyValue("--"+k).trim();if(v)P[k]=v}var t=document.documentElement.dataset.theme;DK=t=="dark";HC=DK?"#2b2d3d":"#16161a";P.acc=DK?"#ff5468":"#D3263A"}
-th();
-function start(){th();S="run";dist=0;spd=260;py=0;vy=0;coins=0;ob=[];co=[];door=null;ds=false;gap=250;document.getElementById("gw").style.display="none"}
-function act(){if(S=="run"){if(py==0)vy=820}else start()}
-cv.addEventListener("pointerdown",function(e){e.preventDefault();cv.focus();act()});
-addEventListener("keydown",function(e){if((e.code=="Space"||e.code=="ArrowUp")&&(S=="run"||document.activeElement==cv)){e.preventDefault();act()}});
-function upd(dt){
-spd=Math.min(340,260+dist/40);dist+=spd*dt;tk+=spd*dt;
-vy-=2400*dt;py+=vy*dt;if(py<=0){py=0;vy=0}
-ob.forEach(function(o){o.x-=spd*dt});co.forEach(function(c){c.x-=spd*dt});
-ob=ob.filter(function(o){return o.x+o.w>-20});co=co.filter(function(c){return c.x>-20&&!c.d});
-gap-=spd*dt;
-if(!ds&&dist>=GOAL-500){ds=true;door={x:W+10}}
-else if(!ds&&gap<=0){var l=LB[Math.floor(Math.random()*LB.length)];cx.font="600 12px "+FN;var w=Math.ceil(cx.measureText(l).width)+18;ob.push({x:W+10,w:w,t:l});[-34,0,34].forEach(function(d,i){co.push({x:W+10+w/2+d,y:GR-(i==1?125:105)})});gap=w+320+Math.random()*180}
-if(door){door.x-=spd*dt;if(106>door.x+8){S="win";document.getElementById("gw").style.display="inline-block";return}}
-for(var i=0;i<ob.length;i++){var o=ob[i];if(106>o.x+4&&78<o.x+o.w-4&&py<30){S="dead";return}}
-co.forEach(function(c){var dx=c.x-92,dy=c.y-(GR-py-30);if(dx*dx+dy*dy<900){c.d=1;coins++}});
-}
-function rr(x,y,w,h,r,c){cx.fillStyle=c;cx.beginPath();if(cx.roundRect)cx.roundRect(x,y,w,h,r);else cx.rect(x,y,w,h);cx.fill()}
-function pr(x,y,w,h,c){cx.fillStyle=c;cx.fillRect(x,y,w,h)}
-function pu(x,y,a,b,w,h,c){pr(x+a*U,y+b*U,w*U,h*U,c)}
-function person(x,y,f,air){
-pu(x,y,1,2,7,4,"#f0d2b8");
-pu(x,y,1,0,7,2,HC);pu(x,y,1,0,7,.5,"#3a3a44");pu(x,y,1,2,1,1,HC);pu(x,y,7,2,1,1,HC);
-pu(x,y,1.5,3,2.5,2,"#1a1a1a");pu(x,y,5,3,2.5,2,"#1a1a1a");pu(x,y,4,3.3,1,.6,"#1a1a1a");
-pu(x,y,2,3.5,1.5,1,"#dce8f3");pu(x,y,5.5,3.5,1.5,1,"#dce8f3");pu(x,y,2.7,3.5,.7,1,"#111");pu(x,y,6.2,3.5,.7,1,"#111");
-pu(x,y,3.5,5,2,.4,"#9a6a5a");
-pu(x,y,1,6,7,3,"#4a6a8a");pu(x,y,0,6.3,1,2,"#4a6a8a");pu(x,y,8,6.3,1,2,"#4a6a8a");pu(x,y,0,8.3,1,.7,"#f0d2b8");pu(x,y,8,8.3,1,.7,"#f0d2b8");
-var a=air?2.6:(f?3:2.2),b=air?2.6:(f?2.2:3);
-pu(x,y,2,9,2,a,"#2b2b30");pu(x,y,5,9,2,b,"#2b2b30");
-}
-function cloud(x,y,k){cx.beginPath();cx.ellipse(x,y,26*k,11*k,0,0,7);cx.ellipse(x+18*k,y-7*k,18*k,12*k,0,0,7);cx.ellipse(x-18*k,y-4*k,16*k,10*k,0,0,7);cx.fill()}
-function hills(c,amp,per,base,sp,ph){cx.fillStyle=c;cx.beginPath();cx.moveTo(0,GR);for(var x=0;x<=W;x+=8)cx.lineTo(x,GR-base-amp*Math.sin((x+tk*sp)/per+ph));cx.lineTo(W,GR);cx.closePath();cx.fill()}
-function scene(){var g=cx.createLinearGradient(0,0,0,GR);
-if(DK){g.addColorStop(0,"#050506");g.addColorStop(1,"#17171b")}else{g.addColorStop(0,"#FAF8F5");g.addColorStop(1,"#EFE7DC")}
-cx.fillStyle=g;cx.fillRect(0,0,W,H);
-if(DK){ST.forEach(function(q,i){cx.globalAlpha=.35+.55*Math.abs(Math.sin(amb*1.3+i));cx.fillStyle="#fff";cx.fillRect(q[0]*W/760,q[1],q[2],q[2])});cx.globalAlpha=1;cx.fillStyle="#f1eedc";cx.beginPath();cx.arc(W-150,62,22,0,7);cx.fill();cx.fillStyle="#0a0a0c";cx.beginPath();cx.arc(W-141,57,19,0,7);cx.fill()}
-else{var rg=cx.createRadialGradient(W-150,62,10,W-150,62,70);rg.addColorStop(0,"rgba(211,38,58,.28)");rg.addColorStop(1,"rgba(211,38,58,0)");cx.fillStyle=rg;cx.fillRect(W-230,0,170,140);cx.fillStyle="#D3263A";cx.beginPath();cx.arc(W-150,62,24,0,7);cx.fill();cx.fillStyle="rgba(255,255,255,.9)";cloud((amb*8+120)%(W+200)-60,86,1);cloud((amb*5+420)%(W+200)-60,128,.8)}
-hills(DK?"#101013":"#E9DFD1",14,70,28,.12,0);hills(DK?"#0b0b0d":"#DACBB7",12,48,10,.25,2);
-cx.fillStyle=DK?"#0a0a0c":"#E4D8C7";cx.fillRect(0,GR,W,H-GR);cx.fillStyle=DK?"#3a3a42":"#141416";cx.fillRect(0,GR,W,2)}
-function draw(){
-cx.clearRect(0,0,W,H);scene();
-var p=Math.min(1,dist/GOAL);
-rr(24,20,W-48,6,3,DK?"rgba(255,255,255,.18)":"rgba(0,0,0,.12)");rr(24,20,Math.max(6,(W-48)*p),6,3,P.acc);
-cx.font="600 13px "+FN;cx.fillStyle=P.mute;cx.textAlign="left";cx.fillText("▶ ×"+coins,24,48);cx.textAlign="right";cx.fillText("Contrato",W-24,48);
-for(var x=-(tk%40);x<W;x+=40)pr(x,GR+8,2,8,DK?"rgba(255,255,255,.14)":"rgba(20,20,22,.18)");
-if(door){rr(door.x,GR-110,64,110,8,P.fg);rr(door.x+48,GR-58,6,6,3,P.surf);cx.fillStyle=P.bg||"#FAF8F5";cx.textAlign="center";cx.font="700 12px "+FN;cx.fillText("Contrato",door.x+30,GR-88)}
-cx.font="600 12px "+FN;cx.textAlign="center";
-ob.forEach(function(o){rr(o.x,GR-34,o.w,34,10,DK?"#ff5468":"#D3263A");cx.fillStyle="#fff";cx.fillText(o.t,o.x+o.w/2,GR-13)});
-co.forEach(function(c){cx.fillStyle=P.acc;cx.beginPath();cx.arc(c.x,c.y,10,0,7);cx.fill();cx.fillStyle=P.surf;cx.beginPath();cx.moveTo(c.x-3,c.y-5);cx.lineTo(c.x+5,c.y);cx.lineTo(c.x-3,c.y+5);cx.fill()});
-person(70,GR-py-60,S=="run"?Math.floor(tk/24)%2:0,py>0);
-if(S!="run"){var t=S=="idle"?["¿Llegás al contrato?",TP?"Tocá para saltar":"Tocá o apretá la barra espaciadora para saltar"]:S=="dead"?["Proyecto rechazado","Tocá para reintentar"]:["¡Contratado!","Juntaste "+coins+" ▶ · tocá para jugar de nuevo"];
-var pw=Math.min(420,W-24);cx.globalAlpha=.92;rr(W/2-pw/2,64,pw,116,22,P.surf);cx.globalAlpha=1;
-cx.textAlign="center";cx.fillStyle=P.fg;cx.font="700 28px "+FN;cx.fillText(t[0],W/2,115);cx.fillStyle=P.mute;cx.font="500 14px "+FN;cx.fillText(t[1],W/2,146)}
-}
-function frame(t){var dt=Math.min(.033,(t-last)/1000||0);last=t;amb+=dt;if(S=="run")upd(dt);if(++fc%90==0)th();draw();requestAnimationFrame(frame)}
-requestAnimationFrame(frame);
 
 addEventListener("pointermove",function(ev){document.querySelectorAll(".eo i").forEach(function(q){var r=q.parentNode.getBoundingClientRect(),ex=r.left+r.width/2,ey=r.top+r.height/2,a=Math.atan2(ev.clientY-ey,ev.clientX-ex),d=Math.min(1,Math.hypot(ev.clientX-ex,ev.clientY-ey)/260);q.style.transform="translate("+Math.cos(a)*d*.06+"em,"+Math.sin(a)*d*.06+"em)"})},{passive:true});
 addEventListener("scroll",function(){var h=document.getElementById("h1");if(h)h.style.setProperty("--sb",Math.min(14,scrollY/40)+"px")},{passive:true});
@@ -455,8 +424,8 @@ init();run();addEventListener("scroll",tick,{passive:true});addEventListener("re
 var tg=document.getElementById("tg"),root=document.documentElement;
 function curT(){return root.dataset.theme||"light"}
 function sync(){var c=curT();tg.dataset.m=c;tg.setAttribute("aria-label",c=="dark"?"Cambiar a modo claro":"Cambiar a modo oscuro");tg.title=c=="dark"?"Modo claro":"Modo medianoche"}
-tg.addEventListener("click",function(){var n=curT()=="dark"?"light":"dark";root.classList.add("tt");root.dataset.theme=n;try{localStorage.setItem("mgt2",n)}catch(e){}sync();th();setTimeout(function(){root.classList.remove("tt")},600)});
-sync();th();
+tg.addEventListener("click",function(){var n=curT()=="dark"?"light":"dark";root.classList.add("tt");root.dataset.theme=n;try{localStorage.setItem("mgt2",n)}catch(e){}sync();setTimeout(function(){root.classList.remove("tt")},600)});
+sync();
 function initEdit(){
 var b=document.createElement("button");b.setAttribute("data-ui","");b.textContent="✎ Editar";b.style.cssText="position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:50;border:0;border-radius:99px;padding:13px 22px;background:var(--acc);color:var(--accfg);font:600 15px inherit;cursor:pointer;box-shadow:0 8px 30px rgba(0,0,0,.3)";document.body.appendChild(b);
 var pn=document.createElement("div");pn.setAttribute("data-ui","");pn.className="pn";document.body.appendChild(pn);
@@ -500,7 +469,7 @@ h1.addEventListener("click",function(){scrollTo({top:0,behavior:"smooth"})});
 var w=[].slice.call(document.querySelectorAll(".rot i")),k=0;setInterval(function(){var a=w[k];k=(k+1)%w.length;a.className="out";setTimeout(function(){a.className=""},800);w[k].className="on"},2300);
 var st=document.getElementById("stmt");if(st){var tx=st.textContent.trim().split(/\s+/);st.innerHTML=tx.map(function(t){return'<span class="wd">'+t+"</span>"}).join(" ");var ws=[].slice.call(st.querySelectorAll(".wd"));
 function sw(){var r=st.getBoundingClientRect(),vh=innerHeight,pr=cl((vh*.85-r.top)/(r.height+vh*.35),0,1),n=Math.round(pr*ws.length*1.15);ws.forEach(function(x,i){x.classList.toggle("on",i<n)})}addEventListener("scroll",sw,{passive:true});sw()}
-var g=document.getElementById("g"),tb=document.getElementById("trabajos");if(g&&tb){var a=document.createElement("div");a.className="arrows";a.innerHTML='<button type="button" aria-label="Anterior">←</button><button type="button" aria-label="Siguiente">→</button>';tb.appendChild(a);var bs=a.querySelectorAll("button");bs[0].onclick=function(){g.scrollBy({left:-300,behavior:"smooth"})};bs[1].onclick=function(){g.scrollBy({left:300,behavior:"smooth"})}}
+document.querySelectorAll("#trabajos .vrow").forEach(function(rw){var gg=rw.querySelector(".grid");if(!gg||gg.children.length<2)return;var a=document.createElement("div");a.className="arrows";a.innerHTML='<button type="button" aria-label="Anterior">←</button><button type="button" aria-label="Siguiente">→</button>';rw.querySelector(".rt").appendChild(a);var bs=a.querySelectorAll("button");bs[0].onclick=function(){gg.scrollBy({left:-300,behavior:"smooth"})};bs[1].onclick=function(){gg.scrollBy({left:300,behavior:"smooth"})}});
 })();
 </script>
 <script>
